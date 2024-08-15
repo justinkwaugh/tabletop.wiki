@@ -28,6 +28,7 @@
 - Last Action says "in a moment" sometimes on game card
 - Admin view toggle
 - game end notification
+- preferred color
 
 ### Fresh Fish
 - Two click expropriation preview / commit on mobile
