@@ -3,6 +3,7 @@
 
 TODO List (In no particular order):
 - Rate Limiting
+- Make tests work and write some
 - Username realtime check when creating / editing username
 - Username typeahead when creating / editing game
 - Reload game state / actions on inconsistency detection (missed notification etc.)
