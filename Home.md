@@ -39,8 +39,10 @@
 - Basic Undo up to last revealed info on your turn
 - Group vote for undo to anywhere
 - Click on history item to jump to it
-- game end notification
-- preferred color
+- Game end notification
+- Preferred color
+- Abandon games
+- Call games
 
 
 
