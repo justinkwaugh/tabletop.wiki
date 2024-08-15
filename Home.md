@@ -27,6 +27,7 @@
 - Single SSE Connection instead of two
 - Last Action says "in a moment" sometimes on game card
 - Admin view toggle
+- Discord interaction responses need to be ephemeral
 
 
 
