@@ -17,12 +17,12 @@ TODO List (In no particular order):
 - Bug with editing game players
 - Show winner in finished game card
 - Two click expropriation preview / commit on mobile
-- Improved bidding UI (not slider)
 - Visual turn indication in tab (color change / icon / etc.)
 - Basic Undo up to last revealed info on your turn
 - Group vote for undo to anywhere
 - Click on history item to jump to it
 - Build more generic graph tools for maps so that it's not duplicated and messy code
+- Add "new version - please refresh" banner or toast
 
 
 
