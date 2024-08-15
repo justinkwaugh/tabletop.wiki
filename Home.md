@@ -27,8 +27,8 @@
 - Single SSE Connection instead of two
 - Last Action says "in a moment" sometimes on game card
 - Admin view toggle
-- game end notification
-- preferred color
+
+
 
 ### Fresh Fish
 - Two click expropriation preview / commit on mobile
@@ -39,6 +39,8 @@
 - Basic Undo up to last revealed info on your turn
 - Group vote for undo to anywhere
 - Click on history item to jump to it
+- game end notification
+- preferred color
 
 
 
