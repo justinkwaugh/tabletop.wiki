@@ -23,6 +23,7 @@ TODO List (In no particular order):
 - Click on history item to jump to it
 - Build more generic graph tools for maps so that it's not duplicated and messy code
 - Add "new version - please refresh" banner or toast
+- Container startup time investigation
 
 
 
