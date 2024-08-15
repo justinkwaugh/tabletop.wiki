@@ -30,6 +30,7 @@
 - Discord interaction responses need to be ephemeral
 - Show game name in title bar
 - Show current player on game card
+- Allow account deletion
 
 
 
