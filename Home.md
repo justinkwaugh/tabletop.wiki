@@ -26,6 +26,7 @@
 - Add "new version - please refresh" banner or toast
 - Single SSE Connection instead of two
 - Last Action says "in a moment" sometimes on game card
+- Admin view toggle
 
 ### Fresh Fish
 - Two click expropriation preview / commit on mobile
