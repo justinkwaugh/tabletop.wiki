@@ -27,6 +27,7 @@
 - Single SSE Connection instead of two
 - Last Action says "in a moment" sometimes on game card
 - Admin view toggle
+- game end notification
 
 ### Fresh Fish
 - Two click expropriation preview / commit on mobile
