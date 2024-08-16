@@ -26,9 +26,7 @@
 - Add "new version - please refresh" banner or toast
 - Single SSE Connection instead of two
 - Last Action says "in a moment" sometimes on game card
-- Admin view toggle
 - Discord interaction responses need to be ephemeral
-- Show game name in title bar
 - Show current player on game card
 - Allow account deletion
 
