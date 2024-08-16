@@ -27,10 +27,7 @@
 - Single SSE Connection instead of two
 - Last Action says "in a moment" sometimes on game card
 - Discord interaction responses need to be ephemeral
-- Show current player on game card
 - Allow account deletion
-
-
 
 ### Fresh Fish
 - Two click expropriation preview / commit on mobile
@@ -45,7 +42,6 @@
 - Preferred color
 - Abandon games
 - Call games
-- Create game not setting active players on game, only state
 
 
 
