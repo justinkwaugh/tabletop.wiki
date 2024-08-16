@@ -21,7 +21,6 @@
 - Email notifications beyond initial invite
 - Don't listen for realtime updates when game is over
 - Bug with editing game players
-- Show winner in finished game card
 - Visual turn indication in tab (color change / icon / etc.)
 - Add "new version - please refresh" banner or toast
 - Single SSE Connection instead of two
