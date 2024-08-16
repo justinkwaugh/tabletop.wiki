@@ -45,6 +45,7 @@
 - Preferred color
 - Abandon games
 - Call games
+- Create game not setting active players on game, only state
 
 
 
