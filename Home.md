@@ -32,7 +32,6 @@
 
 ### General Games
 - Reload game state / actions on inconsistency detection (missed notification etc.)
-- Ensure local and remote action application to state does not interleave
 - Basic Undo up to last revealed info on your turn
 - Group vote for undo to anywhere
 - Click on history item to jump to it
