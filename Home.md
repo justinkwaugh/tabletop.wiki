@@ -23,7 +23,6 @@
 - Bug with editing game players
 - Visual turn indication in tab (color change / icon / etc.)
 - Add "new version - please refresh" banner or toast
-- Single SSE Connection instead of two
 - Last Action says "in a moment" sometimes on game card
 - Discord interaction responses need to be ephemeral
 - Allow account deletion
