@@ -22,7 +22,6 @@
 - Don't listen for realtime updates when game is over
 - Bug with editing game players
 - Visual turn indication in tab (color change / icon / etc.)
-- Add "new version - please refresh" banner or toast
 - Last Action says "in a moment" sometimes on game card
 - Discord interaction responses need to be ephemeral
 - Allow account deletion
