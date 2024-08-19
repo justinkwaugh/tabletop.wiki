@@ -6,7 +6,6 @@
 ### Ops / API
 - Rate Limiting
 - Caching / ETags for various requests
-- Users are being created with UUID not nanoid in some cases
 - Container startup time investigation
 
 ### Dev
