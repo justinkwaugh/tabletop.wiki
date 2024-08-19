@@ -23,7 +23,6 @@
 - Bug with editing game players
 - Visual turn indication in tab (color change / icon / etc.)
 - Last Action says "in a moment" sometimes on game card
-- Discord interaction responses need to be ephemeral
 - Allow account deletion
 
 ### Fresh Fish
