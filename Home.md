@@ -28,8 +28,6 @@
 - Two click expropriation preview / commit on mobile
 
 ### General Games
-- Reload game state / actions on inconsistency detection (missed notification etc.)
-- Basic Undo up to last revealed info on your turn
 - Group vote for undo to anywhere
 - Click on history item to jump to it
 - Game end notification
