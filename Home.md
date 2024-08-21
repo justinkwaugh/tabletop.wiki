@@ -25,7 +25,7 @@
 - Allow account deletion
 
 ### Fresh Fish
-- Two click expropriation preview / commit on mobile
+- Two click expropriation preview / commit on mobile (iOS does not work with long press)
 
 ### General Games
 - Group vote for undo to anywhere
