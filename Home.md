@@ -24,6 +24,7 @@
 - Last Action says "in a moment" sometimes on game card
 - Allow account deletion
 - Sometimes the history is misordered locally
+- Your turn dropdown / badge on avatar
 
 ### Fresh Fish
 - Two click expropriation preview / commit on mobile (iOS does not work with long press)
