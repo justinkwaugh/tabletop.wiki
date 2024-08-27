@@ -5,7 +5,7 @@
 
 ### Ops / API
 - Rate Limiting
-- Caching / ETags for various requests
+- Caching / ETags for /mine /self
 - Container startup time investigation
 
 ### Dev
@@ -23,11 +23,14 @@
 - Visual turn indication in tab (color change / icon / etc.)
 - Last Action says "in a moment" sometimes on game card
 - Allow account deletion
-- Sometimes the history is misordered locally
+- Sometimes the history is misordered locally (maybe already fixed?)
 - Your turn dropdown / badge on avatar
 
 ### Fresh Fish
 - Two click expropriation preview / commit on mobile (iOS does not work with long press)
+
+### Bridges of Shangri-La
+- Zoom controls
 
 ### General Games
 - Group vote for undo to anywhere
