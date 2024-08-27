@@ -29,9 +29,6 @@
 ### Fresh Fish
 - Two click expropriation preview / commit on mobile (iOS does not work with long press)
 
-### Bridges of Shangri-La
-- Zoom controls
-
 ### General Games
 - Group vote for undo to anywhere
 - Click on history item to jump to it
