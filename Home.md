@@ -32,7 +32,6 @@
 - Group vote for undo to anywhere
 - Click on history item to jump to it
 - Game end notification
-- Preferred color
 - Abandon games
 - Call games
 
