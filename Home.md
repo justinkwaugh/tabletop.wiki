@@ -24,6 +24,7 @@
 - Allow account deletion
 - Sometimes the history is misordered locally (maybe already fixed?)
 - Your turn dropdown / badge on avatar
+- bring drag drop touch in to the project instead of cdn
 
 ### Fresh Fish
 - Two click expropriation preview / commit on mobile (iOS does not work with long press)
