@@ -35,6 +35,7 @@
 - Game end notification
 - Abandon games
 - Call games
+- Add colorblind palette options
 
 
 
