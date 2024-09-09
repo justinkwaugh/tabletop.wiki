@@ -36,6 +36,7 @@
 - Abandon games
 - Call games
 - Add colorblind palette options
+- Replay button to create new game with same players
 
 
 
