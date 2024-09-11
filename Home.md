@@ -20,9 +20,7 @@
 - Don't listen for realtime updates when game is over
 - Bug with editing game players
 - Visual turn indication in tab (color change / icon / etc.)
-- Last Action says "in a moment" sometimes on game card
 - Allow account deletion
-- Sometimes the history is misordered locally (maybe already fixed?)
 - Your turn dropdown / badge on avatar
 - bring drag drop touch in to the project instead of cdn
 
@@ -35,7 +33,6 @@
 - Game end notification
 - Abandon games
 - Call games
-- Add colorblind palette options
 - Replay button to create new game with same players
 
 
