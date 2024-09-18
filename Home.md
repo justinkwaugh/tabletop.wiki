@@ -32,7 +32,6 @@
 - Abandon games
 - Call games
 - Replay button to create new game with same players
-- Make history controls a footer on mobile
 
 
 
