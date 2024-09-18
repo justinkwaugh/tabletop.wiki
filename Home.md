@@ -23,9 +23,7 @@
 - Allow account deletion
 - Your turn dropdown / badge on avatar
 - bring drag drop touch in to the project instead of cdn
-
-### Fresh Fish
-- Two click expropriation preview / commit on mobile (iOS does not work with long press)
+- debounce turn notifications
 
 ### General Games
 - Group vote for undo to anywhere
@@ -34,6 +32,8 @@
 - Abandon games
 - Call games
 - Replay button to create new game with same players
+- Make history controls a footer on mobile
+
 
 
 
