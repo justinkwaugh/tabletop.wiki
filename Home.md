@@ -4,7 +4,6 @@
 ## TODO List (In no particular order):
 
 ### Ops / API
-- Caching / ETags for /mine /self
 - Container startup time investigation
 
 ### Dev
