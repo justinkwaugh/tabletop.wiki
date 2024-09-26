@@ -30,6 +30,7 @@
 - Abandon games
 - Call games
 - Replay button to create new game with same players
+- Show game config in game card
 
 
 
