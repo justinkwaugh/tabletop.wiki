@@ -13,7 +13,6 @@
 
 ### Site
 - Username realtime check when creating / editing username
-- Username typeahead when creating / editing game
 - Logout should cancel network requests in progress or at least ignore the responses
 - Email notifications beyond initial invite
 - Don't listen for realtime updates when game is over
