@@ -7,9 +7,7 @@
 - Container startup time investigation
 
 ### Dev
-- Make tests work and write some
 - Rename "Hydrated" stuff to something not stupid
-- Build more generic graph tools for maps so that it's not duplicated and messy code
 
 ### Site
 - Username realtime check when creating / editing username
@@ -21,7 +19,6 @@
 - Allow account deletion
 - Your turn dropdown / badge on avatar
 - bring drag drop touch in to the project instead of cdn
-- debounce turn notifications
 
 ### General Games
 - Group vote for undo to anywhere
