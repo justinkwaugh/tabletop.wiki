@@ -15,7 +15,6 @@
 
 ### General Games
 - Group vote for undo to anywhere
-- Click on history item to jump to it
 - Abandon games
 - Call games
 - Replay button to create new game with same players
